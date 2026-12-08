@@ -1,0 +1,28 @@
+# Benchmark-only ideal indices for the Fig. 1b positive control.
+materials:
+  background:
+    name: assumed_background_n1
+    refractive_index: 1.0
+    relative_permittivity: 1.0
+    dispersion_model: constant_lossless_isotropic_scalar_assumption
+    provenance_note: "n=1 background is a benchmark assumption, not a material identification."
+  low_index:
+    name: low_index_ideal
+    refractive_index: 1.5
+    relative_permittivity: 2.25
+    permittivity_basis: n_squared_assuming_relative_permeability_1
+    dispersion_model: constant_lossless_isotropic_scalar_assumption
+  high_index:
+    name: high_index_ideal
+    refractive_index: 3.5
+    relative_permittivity: 12.25
+    permittivity_basis: n_squared_assuming_relative_permeability_1
+    dispersion_model: constant_lossless_isotropic_scalar_assumption
+benchmark_provenance:
+  reference: "Yang et al., Fig. 1b (ideal positive-control case)"
+  parameters: {f: 0.75, h_high: 0.25, n_high: 3.5, n_low: 1.5, background_n_assumption: 1.0}
+  absolute_period: null
+  method_comparison_note: "Paper uses FEM/RCWA; this is a cross-method MPB benchmark, not an exact reproduction."
+  material_model_note: "Real, isotropic, frequency-independent, lossless scalar permittivities; no chemical material assignment."
+
+geometry_scope_note: "Only G0 is Yang Fig. 1b geometry; G1 trapezoid and G2 ellipse are proposed equal-area project variants retaining M_y."

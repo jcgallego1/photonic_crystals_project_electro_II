@@ -1,0 +1,11 @@
+name: photonic-notebook
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pymeep=1.35.1
+  - mpb=1.12.0
+  - numpy
+  - matplotlib
+  - pyyaml
+  - jupyterlab

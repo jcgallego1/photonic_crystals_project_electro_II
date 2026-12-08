@@ -1,0 +1,56 @@
+# Benchmark-only geometry transcribed from the ideal f=.75, h=.25 case in Yang et al. Fig. 1b.
+# Do not replace configs/geometries.yaml: these dimensions are specific to the Fig. 1 control.
+lattice:
+  periods_over_a: {x: 1.0, y: 1.0, z: 1.0}
+  motif_center_xy_over_a: [0.0, 0.0]
+  mirror_symmetry: {name: M_y, operation: [x, -y, z], plane: xz, plane_equation: y = 0}
+stack:
+  period_over_a: 1.0
+  sequence_bottom_to_top:
+    - {material_role: low_index, thickness_over_a: 0.75}
+    - {material_role: high_index, thickness_over_a: 0.25}
+  motif_orientation: same_in_both_layers
+common_cross_section_area_fraction: 0.28125
+geometries:
+  G0:
+    shape: triangle
+    f: 0.75
+    vertices_xy_over_a:
+      - [-0.375, -0.375]
+      - [-0.375, 0.375]
+      - [0.375, 0.0]
+    area_fraction: 0.28125
+    mirror_symmetry: M_y
+  G1:
+    # Project variant: equal area and My symmetry; this trapezoid is not Yang's motif.
+    shape: trapezoid
+    f: 0.75
+    parallel_bases_direction: y
+    long_base_side: x_negative
+    long_base_over_a: 0.5
+    short_base_over_a: 0.25
+    separation_over_a: 0.75
+    vertices_xy_over_a:
+      - [-0.375, -0.25]
+      - [-0.375, 0.25]
+      - [0.375, 0.125]
+      - [0.375, -0.125]
+    area_fraction: 0.28125
+    long_to_short_base_ratio: 2.0
+    mirror_symmetry: M_y
+    project_choice: true
+  G2:
+    # Project variant: equal area ellipse; not Yang's motif.
+    shape: ellipse
+    center_xy_over_a: [0.0, 0.0]
+    major_axis_direction: x
+    major_to_minor_axis_ratio: 1.5
+    major_diameter_over_a: 0.733548
+    minor_diameter_over_a: 0.489032
+    major_diameter_formula: sqrt(4 * area_fraction * 1.5 / pi)
+    minor_diameter_formula: sqrt(4 * area_fraction / (1.5 * pi))
+    f: 0.75
+    area_fraction: 0.28125
+    mirror_symmetry: M_y
+    additional_symmetry: mirror_x
+    project_choice: true

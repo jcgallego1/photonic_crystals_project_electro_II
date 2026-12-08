@@ -1,0 +1,12 @@
+case,wall_seconds,cpu_percent,exit_code
+A0_orig_default_threads,727.76,3193,0
+A1_orig_1thread,382.69,98,0
+A2_sym_w1,107.71,98,0
+A3_nosym_w24,197.10,2198,0
+A4_sym_w24,58.48,2112,0
+B_G0_sym_w8,615.30,739,0
+B_G0_sym_w16,742.06,1486,0
+B_G0_sym_w24,786.71,2236,0
+B_G0_sym_w32,809.52,2916,0
+B_G1_sym_w24,846.17,2277,0
+B_G2_sym_w24,829.41,2273,0

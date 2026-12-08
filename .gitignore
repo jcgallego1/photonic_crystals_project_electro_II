@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Archivos que MPB/Meep pueden escribir al ejecutar las demostraciones
+*.h5
+*.out
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

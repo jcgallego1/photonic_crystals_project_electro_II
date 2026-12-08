@@ -1,0 +1,7 @@
+﻿task: yang_fig1_ideal_positive_control
+geometry_file: geometries_yang_fig1_ideal.yaml
+materials_file: materials_yang_fig1_ideal.yaml
+resolution_pixels_per_a: 32
+number_of_bands: 8
+eigensolver_tolerance: 1.0e-8
+subpixel_mesh_size: 3
